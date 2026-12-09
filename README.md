@@ -20,7 +20,7 @@ Agent Performance: Evaluating Sales Agent participation, opportunity management,
 
 ## Key Findings
 
-Sales Performance: 8,800 Opportunities generated approximately $100 million in Won value, with an overall win rate of 63%.
+Sales Performance: There are 8,800 Opportunities, with an overall win rate of 63% among closed Opportunities, generating approximately $100 million in Won value
 
 Sales Pipeline: 2,089 Opportunities remain active, representing potential revenue opportunities.
 
